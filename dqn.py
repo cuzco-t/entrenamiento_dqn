@@ -48,13 +48,14 @@ if torch.cuda.is_available():
 # ============================================================================
 # CONFIGURATION
 # ============================================================================
-
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
 DB_CONFIG = {
-    'host': 'aws-1-us-east-1.pooler.supabase.com',
-    'port': 5432,
-    'database': 'postgres',
-    'user': 'postgres.vplffrljoikzrypkvtys',
-    'password': 'yUde0ru4iTIBAD7b'
+    'host': os.getenv('DB_HOST'),
+    'port': os.getenv('DB_PORT'),
+    'database': os.getenv('DB_NAME'),
+    'user': os.getenv('DB_USER'),
+    'password': os.getenv('DB_PASSWORD')
 }
 
 # Determine device (CUDA or CPU)
