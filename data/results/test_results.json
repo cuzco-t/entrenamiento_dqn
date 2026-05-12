@@ -1,0 +1,128 @@
+[
+  {
+    "fase": 1,
+    "nombre": "tratar_duplicados",
+    "accion": {
+      "numero": 2,
+      "nombre": null,
+      "dimension": 187
+    }
+  },
+  {
+    "fase": 2,
+    "nombre": "codificar_variables_binarias",
+    "accion": {
+      "numero": 2,
+      "nombre": null,
+      "dimension": 189
+    }
+  },
+  {
+    "fase": 3,
+    "nombre": "tratar_faltantes_numericos",
+    "accion": {
+      "numero": 2,
+      "nombre": "eliminar",
+      "dimension": 191
+    }
+  },
+  {
+    "fase": 4,
+    "nombre": "tratar_faltantes_strings",
+    "accion": {
+      "numero": 3,
+      "nombre": "etiqueta_desconocido",
+      "dimension": 199
+    }
+  },
+  {
+    "fase": 5,
+    "nombre": "codificar_variables_categoricas_rango_bajo",
+    "accion": {
+      "numero": 2,
+      "nombre": null,
+      "dimension": 202
+    }
+  },
+  {
+    "fase": 6,
+    "nombre": "codificar_variables_categoricas_rango_medio",
+    "accion": {
+      "numero": 1,
+      "nombre": "eliminar_variable",
+      "dimension": 204
+    }
+  },
+  {
+    "fase": 7,
+    "nombre": "codificar_variables_categoricas_rango_alto",
+    "accion": {
+      "numero": 1,
+      "nombre": "eliminar_columna",
+      "dimension": 206
+    }
+  },
+  {
+    "fase": 8,
+    "nombre": "tratar_outliers_numericos",
+    "accion": {
+      "numero": 6,
+      "nombre": "moda",
+      "dimension": 212
+    }
+  },
+  {
+    "fase": 9,
+    "nombre": "escalar_datos_numericos",
+    "accion": {
+      "numero": 5,
+      "nombre": "standard_scaler",
+      "dimension": 218
+    }
+  },
+  {
+    "fase": 10,
+    "nombre": "normalizar_datos_numericos",
+    "accion": {
+      "numero": 5,
+      "nombre": null,
+      "dimension": 223
+    }
+  },
+  {
+    "fase": 11,
+    "nombre": "crear_nueva_variable",
+    "accion": {
+      "numero": 1,
+      "nombre": "llm_deepseek-r1:8b",
+      "dimension": 226
+    }
+  },
+  {
+    "fase": 12,
+    "nombre": "seleccionar_variables",
+    "accion": {
+      "numero": 7,
+      "nombre": null,
+      "dimension": 236
+    }
+  },
+  {
+    "fase": 13,
+    "nombre": "modelo_ml",
+    "accion": {
+      "numero": 1,
+      "nombre": "deepseek-r1:8b",
+      "dimension": 277
+    }
+  },
+  {
+    "fase": 14,
+    "nombre": "clasificacion",
+    "accion": {
+      "numero": 4,
+      "nombre": "decision_tree",
+      "dimension": 247
+    }
+  }
+]

@@ -1,0 +1,573 @@
+[
+    {
+        "fase": 1,
+        "nombre": "tratar_duplicados",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "eliminar",
+                "dimension": 186
+            },
+            {
+                "numero": 2,
+                "nombre": null,
+                "dimension": 187
+            }
+        ]
+    },
+    {
+        "fase": 2,
+        "nombre": "codificar_variables_binarias",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "label_encoding",
+                "dimension": 188
+            },
+            {
+                "numero": 2,
+                "nombre": null,
+                "dimension": 189
+            }
+        ]
+    },
+    {
+        "fase": 3,
+        "nombre": "tratar_faltantes_numericos",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "aleatorio",
+                "dimension": 190
+            },
+            {
+                "numero": 2,
+                "nombre": "eliminar",
+                "dimension": 191
+            },
+            {
+                "numero": 3,
+                "nombre": "media",
+                "dimension": 192
+            },
+            {
+                "numero": 4,
+                "nombre": "media_geometrica",
+                "dimension": 193
+            },
+            {
+                "numero": 5,
+                "nombre": "mediana",
+                "dimension": 194
+            },
+            {
+                "numero": 6,
+                "nombre": "moda",
+                "dimension": 195
+            },
+            {
+                "numero": 7,
+                "nombre": null,
+                "dimension": 196
+            }
+        ]
+    },
+    {
+        "fase": 4,
+        "nombre": "tratar_faltantes_strings",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "aleatorio",
+                "dimension": 197
+            },
+            {
+                "numero": 2,
+                "nombre": "eliminar",
+                "dimension": 198
+            },
+            {
+                "numero": 3,
+                "nombre": "etiqueta_desconocido",
+                "dimension": 199
+            },
+            {
+                "numero": 4,
+                "nombre": "moda",
+                "dimension": 200
+            }
+        ]
+    },
+    {
+        "fase": 5,
+        "nombre": "codificar_variables_categoricas_rango_bajo",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "label_encoding",
+                "dimension": 201
+            },
+            {
+                "numero": 2,
+                "nombre": null,
+                "dimension": 202
+            },
+            {
+                "numero": 3,
+                "nombre": "one_hot_encoding",
+                "dimension": 203
+            }
+        ]
+    },
+    {
+        "fase": 6,
+        "nombre": "codificar_variables_categoricas_rango_medio",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "eliminar_variable",
+                "dimension": 204
+            },
+            {
+                "numero": 2,
+                "nombre": "frequency_encoding",
+                "dimension": 205
+            }
+        ]
+    },
+    {
+        "fase": 7,
+        "nombre": "codificar_variables_categoricas_rango_alto",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "eliminar_columna",
+                "dimension": 206
+            }            
+        ]                
+    },
+    {
+        "fase": 8,
+        "nombre": "tratar_outliers_numericos",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "aleatorio",
+                "dimension": 207
+            },
+            {
+                "numero": 2,
+                "nombre": "eliminar",
+                "dimension": 208
+            },
+            {
+                "numero": 3,
+                "nombre": "media",
+                "dimension": 209
+            },
+            {
+                "numero": 4,
+                "nombre": "media_geometrica",
+                "dimension": 210
+            },
+            {
+                "numero": 5,
+                "nombre": "mediana",
+                "dimension": 211
+            },
+            {
+                "numero": 6,
+                "nombre": "moda",
+                "dimension": 212
+            },
+            {
+                "numero": 7,
+                "nombre": null,
+                "dimension": 213
+            }
+        ]
+    },
+    {
+        "fase": 9,
+        "nombre": "escalar_datos_numericos",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "max_abs_scaler",
+                "dimension": 214
+            },
+            {
+                "numero": 2,
+                "nombre": "min_max",
+                "dimension": 215
+            },
+            {
+                "numero": 3,
+                "nombre": null,
+                "dimension": 216
+            },
+            {
+                "numero": 4,
+                "nombre": "robust_scaler",
+                "dimension": 217
+            },
+            {
+                "numero": 5,
+                "nombre": "standard_scaler",
+                "dimension": 218
+            }
+        ]
+    },
+    {
+        "fase": 10,
+        "nombre": "normalizar_datos_numericos",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "box_cox",
+                "dimension": 219
+            },
+            {
+                "numero": 2,
+                "nombre": "cuadrado",
+                "dimension": 220
+            },
+            {
+                "numero": 3,
+                "nombre": "inverso",
+                "dimension": 221
+            },
+            {
+                "numero": 4,
+                "nombre": "ln",
+                "dimension": 222
+            },
+            {
+                "numero": 5,
+                "nombre": null,
+                "dimension": 223
+            },
+            {
+                "numero": 6,
+                "nombre": "sqrt",
+                "dimension": 224
+            },
+            {
+                "numero": 7,
+                "nombre": "z_score",
+                "dimension": 225
+            }
+        ]
+    },
+    {
+        "fase": 11,
+        "nombre": "crear_nueva_variable",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "llm_deepseek-r1:8b",
+                "dimension": 226
+            },
+            {
+                "numero": 2,
+                "nombre": "llm_llama3.1:8b",
+                "dimension": 227
+            },
+            {
+                "numero": 3,
+                "nombre": "llm_qwen2.5-coder:7b",
+                "dimension": 228
+            },
+            {
+                "numero": 4,
+                "nombre": null,
+                "dimension": 229
+            }
+        ]
+    },
+    {
+        "fase": 12,
+        "nombre": "seleccionar_variables",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "llm_deepseek-r1:8b",
+                "dimension": 230
+            },
+            {
+                "numero": 2,
+                "nombre": "llm_llama3.1:8b",
+                "dimension": 231
+            },
+            {
+                "numero": 3,
+                "nombre": "llm_qwen2.5-coder:7b",
+                "dimension": 232
+            },
+            {
+                "numero": 4,
+                "nombre": "mutual_info_25",
+                "dimension": 233
+            },
+            {
+                "numero": 5,
+                "nombre": "mutual_info_50",
+                "dimension": 234
+            },
+            {
+                "numero": 6,
+                "nombre": "mutual_info_75",
+                "dimension": 235
+            },
+            {
+                "numero": 7,
+                "nombre": null,
+                "dimension": 236
+            },
+            {
+                "numero": 8,
+                "nombre": "pca_90",
+                "dimension": 237
+            },
+            {
+                "numero": 9,
+                "nombre": "pca_95",
+                "dimension": 238
+            },
+            {
+                "numero": 10,
+                "nombre": "pca_99",
+                "dimension": 239
+            },
+            {
+                "numero": 11,
+                "nombre": "select_from_model",
+                "dimension": 240
+            },
+            {
+                "numero": 12,
+                "nombre": "umap_20",
+                "dimension": 241
+            },
+            {
+                "numero": 13,
+                "nombre": "umap_50",
+                "dimension": 242
+            },
+            {
+                "numero": 14,
+                "nombre": "umap_80",
+                "dimension": 243
+            }
+        ]
+    },
+    {
+        "fase": 13,
+        "nombre": "",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "deepseek-r1:8b",
+                "dimension": 277
+            },
+            {
+                "numero": 2,
+                "nombre": "llama3.1:8b",
+                "dimension": 278
+            },
+            {
+                "numero": 3,
+                "nombre": "qwen2.5-coder:7b",
+                "dimension": 279
+            },
+            {
+                "numero": 4,
+                "nombre": null,
+                "dimension": 280
+            }
+        ]
+    },
+    {
+        "fase": 14,
+        "nombre": "clasificacion",
+        "acciones": [
+            {
+            "numero": 1,
+            "nombre": "logistic_regression",
+            "dimension": 244
+            },
+            {
+                "numero": 2,
+                "nombre": "sgd_classifier",
+                "dimension": 245
+            },
+            {
+                "numero": 3,
+                "nombre": "ridge_classifier",
+                "dimension": 246
+            },
+            {
+                "numero": 4,
+                "nombre": "decision_tree",
+                "dimension": 247
+            },
+            {
+                "numero": 5,
+                "nombre": "random_forest",
+                "dimension": 248
+            },
+            {
+                "numero": 6,
+                "nombre": "gradient_boosting",
+                "dimension": 249
+            },
+            {
+                "numero": 7,
+                "nombre": "hist_gradient_boosting",
+                "dimension": 250
+            },
+            {
+                "numero": 8,
+                "nombre": "ada_boost",
+                "dimension": 251
+            },
+            {
+                "numero": 9,
+                "nombre": "svc",
+                "dimension": 252
+            },
+            {
+                "numero": 10,
+                "nombre": "linear_svc",
+                "dimension": 253
+            },
+            {
+                "numero": 11,
+                "nombre": "knn",
+                "dimension": 254
+            },
+            {
+                "numero": 12,
+                "nombre": "gaussian_nb",
+                "dimension": 255
+            },
+            {
+                "numero": 13,
+                "nombre": "multinomial_nb",
+                "dimension": 256
+            },
+            {
+                "numero": 14,
+                "nombre": "mlp_classifier",
+                "dimension": 257
+            },
+            {
+                "numero": 15,
+                "nombre": "linear_discriminant_analysis",
+                "dimension": 258
+            },
+            {
+                "numero": 16,
+                "nombre": "quadratic_discriminant_analysis",
+                "dimension": 259
+            }
+        ]
+    },
+    {
+        "fase": 15,
+        "nombre": "regresion",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "lineal",
+                "dimension": 260
+            },
+            {
+                "numero": 2,
+                "nombre": "ridge",
+                "dimension": 261
+            },
+            {
+                "numero": 3,
+                "nombre": "lasso",
+                "dimension": 262
+            },
+            {
+                "numero": 4,
+                "nombre": "elasticnet",
+                "dimension": 263
+            },
+            {
+                "numero": 5,
+                "nombre": "svr",
+                "dimension": 264
+            },
+            {
+                "numero": 6,
+                "nombre": "knn",
+                "dimension": 265
+            },
+            {
+                "numero": 7,
+                "nombre": "arbol_decision",
+                "dimension": 266
+            },
+            {
+                "numero": 8,
+                "nombre": "random_forest",
+                "dimension": 267
+            },
+            {
+                "numero": 9,
+                "nombre": "gradient_boosting",
+                "dimension": 268
+            },
+            {
+                "numero": 10,
+                "nombre": "ada_boost",
+                "dimension": 269
+            },
+            {
+                "numero": 11,
+                "nombre": "mlp_regressor",
+                "dimension": 270
+            }
+        ]
+    },
+    {
+        "fase": 16,
+        "nombre": "clustering",
+        "acciones": [
+            {
+                "numero": 1,
+                "nombre": "kmeans",
+                "dimension": 271
+            },
+            {
+                "numero": 2,
+                "nombre": "dbscan",
+                "dimension": 272
+            },
+            {
+                "numero": 3,
+                "nombre": "agglomerative_clustering",
+                "dimension": 273
+            },
+            {
+                "numero": 4,
+                "nombre": "mean_shift",
+                "dimension": 274
+            },
+            {
+                "numero": 5,
+                "nombre": "spectral_clustering",
+                "dimension": 275
+            },
+            {
+                "numero": 6,
+                "nombre": "birch",
+                "dimension": 276
+            }
+        ]
+    }
+]

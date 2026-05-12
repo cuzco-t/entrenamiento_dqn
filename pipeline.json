@@ -1,0 +1,20 @@
+[
+    {
+        "fase": 1,
+        "nombre": "tratar_duplicados",
+        "accion": {
+            "numero": 2,
+            "nombre": null,
+            "dimension": 187
+        }
+    },
+    {
+        "fase": 2,
+        "nombre": "codificar_variables_binarias",
+        "accion": {
+            "numero": 1,
+            "nombre": "label_encoding",
+            "dimension": 188
+        }
+    }
+]

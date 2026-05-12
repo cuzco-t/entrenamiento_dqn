@@ -1,0 +1,14 @@
+{
+  "input_size": 280,
+  "output_size": 95,
+  "hidden_layers": [
+    2983,
+    1134,
+    1683,
+    1202,
+    3388,
+    2429
+  ],
+  "best_validation_loss": 0.023511884009672537,
+  "training_timestamp": "20260502_182413"
+}
